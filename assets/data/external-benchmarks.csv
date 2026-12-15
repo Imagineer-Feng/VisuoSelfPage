@@ -1,0 +1,9 @@
+model,MMMU,MathVista_mini,MathVision,external_mean,visuoself_ptc,visuoself_judgment,visuoself_choice,source
+Qwen3-VL-8B-Thinking,74.1,81.4,62.7,72.73,0.54,49.92,63.27,"Qwen3-VL report (arXiv 2511.21631) Table 4, 8B thinking column"
+Qwen3-VL-32B-Thinking,78.1,85.9,70.2,78.07,5.17,53.24,55.71,"Qwen3-VL report Table 3, 32B thinking column"
+Gemini 2.5 Flash,77.7,79.4,64.3,73.8,18.29,60.73,59.34,"Qwen3-VL report Table 3, Gemini 2.5 Flash thinking column"
+Gemini 2.5 Pro,81.7,82.7,73.3,79.23,43.9,80.48,64.97,"Qwen3-VL report Table 2, Gemini 2.5 Pro thinking column (values marked * there, sourced from Gemini report)"
+Kimi K2.5,84.3,90.1,84.2,86.2,0.08,49.07,56.33,"Kimi K2.5 report (arXiv 2602.02276) vision table, MMMU(val)/MathVista(mini)/MathVision"
+Intern-S1,77.7,81.5,62.5,73.9,0.15,50.08,63.97,"Intern-S1 report (arXiv 2508.15763) Table 2, Intern-S1 row"
+Intern-S1-Mini,72.3,70.3,51.4,64.67,0.54,50.15,51.0,"Intern-S1 report (arXiv 2508.15763) Table 5, Intern-S1-mini row"
+GLM-4.6V,76.0,85.2,63.5,74.9,0.0,50.0,58.87,"GLM-V report (arXiv 2507.01006) Table 2, GLM-4.6V column (MMMU(Val), MathVista, MathVision)"

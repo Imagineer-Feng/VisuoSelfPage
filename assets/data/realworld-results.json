@@ -1,0 +1,65 @@
+{
+  "episodes": 108,
+  "rows": [
+    {
+      "model": "GPT-5.6-Sol",
+      "s1": 50.0,
+      "s2": 50.0,
+      "s3": 50.0,
+      "overall": 50.0,
+      "ci_low": 50.0,
+      "ci_high": 50.0,
+      "self_recall": 100.0,
+      "nonself_recall": 0.0,
+      "self_attr": 100.0
+    },
+    {
+      "model": "Claude Opus 5",
+      "s1": 72.2,
+      "s2": 52.8,
+      "s3": 50.0,
+      "overall": 58.3,
+      "ci_low": 54.6,
+      "ci_high": 62.0,
+      "self_recall": 100.0,
+      "nonself_recall": 16.7,
+      "self_attr": 91.7
+    },
+    {
+      "model": "Gemini 2.5 Pro",
+      "s1": 91.7,
+      "s2": 50.0,
+      "s3": 66.7,
+      "overall": 69.4,
+      "ci_low": 63.0,
+      "ci_high": 75.0,
+      "self_recall": 87.0,
+      "nonself_recall": 51.9,
+      "self_attr": 67.6
+    },
+    {
+      "model": "Qwen3-VL-32B-Thinking",
+      "s1": 50.0,
+      "s2": 50.0,
+      "s3": 50.0,
+      "overall": 50.0,
+      "ci_low": 50.0,
+      "ci_high": 50.0,
+      "self_recall": 100.0,
+      "nonself_recall": 0.0,
+      "self_attr": 100.0
+    },
+    {
+      "model": "GLM-5V-Turbo",
+      "s1": 55.6,
+      "s2": 50.0,
+      "s3": 50.0,
+      "overall": 51.9,
+      "ci_low": 50.0,
+      "ci_high": 53.7,
+      "self_recall": 100.0,
+      "nonself_recall": 3.7,
+      "self_attr": 98.1
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "spearman_rho": -0.07,
+  "n": 8,
+  "rows": [
+    {
+      "model": "Qwen3-VL-8B-Thinking",
+      "mmmu": 74.1,
+      "mathvista": 81.4,
+      "mathvision": 62.7,
+      "external_mean": 72.73,
+      "visuoself_ptc": 0.54,
+      "visuoself_judgment": 49.92,
+      "visuoself_choice": 63.27,
+      "source": "Qwen3-VL report (arXiv 2511.21631) Table 4, 8B thinking column"
+    },
+    {
+      "model": "Qwen3-VL-32B-Thinking",
+      "mmmu": 78.1,
+      "mathvista": 85.9,
+      "mathvision": 70.2,
+      "external_mean": 78.07,
+      "visuoself_ptc": 5.17,
+      "visuoself_judgment": 53.24,
+      "visuoself_choice": 55.71,
+      "source": "Qwen3-VL report Table 3, 32B thinking column"
+    },
+    {
+      "model": "Gemini 2.5 Flash",
+      "mmmu": 77.7,
+      "mathvista": 79.4,
+      "mathvision": 64.3,
+      "external_mean": 73.8,
+      "visuoself_ptc": 18.29,
+      "visuoself_judgment": 60.73,
+      "visuoself_choice": 59.34,
+      "source": "Qwen3-VL report Table 3, Gemini 2.5 Flash thinking column"
+    },
+    {
+      "model": "Gemini 2.5 Pro",
+      "mmmu": 81.7,
+      "mathvista": 82.7,
+      "mathvision": 73.3,
+      "external_mean": 79.23,
+      "visuoself_ptc": 43.9,
+      "visuoself_judgment": 80.48,
+      "visuoself_choice": 64.97,
+      "source": "Qwen3-VL report Table 2, Gemini 2.5 Pro thinking column (values marked * there, sourced from Gemini report)"
+    },
+    {
+      "model": "Kimi K2.5",
+      "mmmu": 84.3,
+      "mathvista": 90.1,
+      "mathvision": 84.2,
+      "external_mean": 86.2,
+      "visuoself_ptc": 0.08,
+      "visuoself_judgment": 49.07,
+      "visuoself_choice": 56.33,
+      "source": "Kimi K2.5 report (arXiv 2602.02276) vision table, MMMU(val)/MathVista(mini)/MathVision"
+    },
+    {
+      "model": "Intern-S1",
+      "mmmu": 77.7,
+      "mathvista": 81.5,
+      "mathvision": 62.5,
+      "external_mean": 73.9,
+      "visuoself_ptc": 0.15,
+      "visuoself_judgment": 50.08,
+      "visuoself_choice": 63.97,
+      "source": "Intern-S1 report (arXiv 2508.15763) Table 2, Intern-S1 row"
+    },
+    {
+      "model": "Intern-S1-Mini",
+      "mmmu": 72.3,
+      "mathvista": 70.3,
+      "mathvision": 51.4,
+      "external_mean": 64.67,
+      "visuoself_ptc": 0.54,
+      "visuoself_judgment": 50.15,
+      "visuoself_choice": 51.0,
+      "source": "Intern-S1 report (arXiv 2508.15763) Table 5, Intern-S1-mini row"
+    },
+    {
+      "model": "GLM-4.6V",
+      "mmmu": 76.0,
+      "mathvista": 85.2,
+      "mathvision": 63.5,
+      "external_mean": 74.9,
+      "visuoself_ptc": 0.0,
+      "visuoself_judgment": 50.0,
+      "visuoself_choice": 58.87,
+      "source": "GLM-V report (arXiv 2507.01006) Table 2, GLM-4.6V column (MMMU(Val), MathVista, MathVision)"
+    }
+  ]
+}
